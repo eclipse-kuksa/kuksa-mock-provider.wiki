@@ -25,15 +25,27 @@ Trigger workflow mock-provider
 
 Make sure that a container is published at https://github.com/eclipse-kuksa/kuksa-mock-provider/pkgs/container/kuksa-mock-provider%2Fmock-provider
 
-# Create pre-relase
+# Test with Docker
 
-Run the [release action](https://github.com/eclipse/kuksa.val.services/actions/workflows/release.yml).
+Start databroker
 
-## Check content
+```bash
+docker run --net=host ghcr.io/eclipse/kuksa.val/databroker:latest
+```
 
-Check that content is similar to:
+Start Mock service
 
-![image](https://github.com/eclipse/kuksa.val.services/assets/30996601/8c7d5aeb-5cd1-4efb-9294-afb4ea87decf)
+```bash
+user:~/kuksa-mock-provider$ docker run --net=host ghcr.io/eclipse-kuksa/kuksa-mock-provider/mock-provider:latest
+INFO:mock_service:Initialization ...
+INFO:mock_service:Connecting to Data Broker [127.0.0.1:55555]
+INFO:kuksa_client.grpc:No Root CA present, it will not be possible to use a secure connection!
+INFO:kuksa_client.grpc:Establishing insecure channel
+INFO:mock_service:Databroker connected!
+```
+
+# Create pre-release
+
 
 ## Update Release notes
 
