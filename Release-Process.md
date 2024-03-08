@@ -21,6 +21,10 @@ Use the form `X.Y.Z`
 
 # Trigger docker containers for that version
 
+Trigger workflow mock-provider
+
+Make sure that a container is published at https://github.com/eclipse-kuksa/kuksa-mock-provider/pkgs/container/kuksa-mock-provider%2Fmock-provider
+
 # Create pre-relase
 
 Run the [release action](https://github.com/eclipse/kuksa.val.services/actions/workflows/release.yml).
