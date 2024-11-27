@@ -3,6 +3,14 @@
 
 Typically something like X.Y.Z
 
+# Update Dependencies
+
+Do you need a new version of kuksa-client? Then possibly update `requirements.in` and then do
+
+```bash
+pip-compile -U requirements.in
+```
+
 # Update Version in source code
 
 * Update version in `setup.py`
